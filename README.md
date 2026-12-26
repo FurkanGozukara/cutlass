@@ -1,3 +1,59 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# CUTLASS: CUDA C++ Templates for Fast Matrix Multiplication on NVIDIA GPUs
+
+**NVIDIA's C++ template library for matrix multiplication and related GPU kernels, here as a copy of the jwfromm fork. FlashAttention is one of the projects that builds on CUTLASS.**
+
+<a href="https://www.patreon.com/c/SECourses"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="SECourses on Patreon"></a>
+<a href="https://furkangozukara.com/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=ptuLL0C72Ms"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This repository is made to be only used by SECourses Patreon members.** Get the SECourses 1-click installers, files and updates from Patreon: **[SECourses on Patreon](https://www.patreon.com/c/SECourses)**
+>
+> Not a member, or want to use this repository in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [jwfromm/cutlass](https://github.com/jwfromm/cutlass)
+
+CUTLASS is NVIDIA's library of CUDA C++ building blocks for matrix multiplication and similar kernels, from full precision down to small number formats. Developers use it to write their own fast GPU kernels. This repository copies the fork by jwfromm.
+
+If you only need finished libraries for AI apps, the pre-compiled wheels and the CUDA guides below save you the build.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=ptuLL0C72Ms"><img src="https://img.youtube.com/vi/ptuLL0C72Ms/maxresdefault.jpg" width="100%" alt="Old Manual AI Setup vs New 1-Click Installer: CUDA, cuDNN, Python and VS Build Tools on Windows"></a><br><a href="https://www.youtube.com/watch?v=ptuLL0C72Ms"><b>Old Manual AI Setup vs New 1-Click Installer: CUDA, cuDNN, Python and VS Build Tools on Windows</b></a><br><a href="https://furkangozukara.com/videos/stop-installing-cuda-and-python-by-hand-one-click-gets-your-pc-ready/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=djv29eWBBag"><img src="https://img.youtube.com/vi/djv29eWBBag/maxresdefault.jpg" width="100%" alt="Tela C++/CUDA Engine: MiniMax H3 Up to 2x Faster for Text to Video, Image to Video and Avatars"></a><br><a href="https://www.youtube.com/watch?v=djv29eWBBag"><b>Tela C++/CUDA Engine: MiniMax H3 Up to 2x Faster for Text to Video, Image to Video and Avatars</b></a><br><a href="https://furkangozukara.com/videos/tela-c-cuda-engine-minimax-h3-up-to-2x-faster-for-text-to-video-image/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [How to Fix CUDA and C++ Build Errors for Python AI Apps on Windows](https://furkangozukara.com/guides/fix-cuda-cpp-build-errors-python-ai-windows/): Fix CUDA and C++ build errors in Python AI apps on Windows: set up Visual Studio, MSVC, CUDA 13.1 and 12.9.1, cuDNN, Python and PATH order the right way.
+- [AI Requirements Installer for Windows and Ubuntu: Python, CUDA and C++ in One Run](https://furkangozukara.com/guides/ai-requirements-installer-windows-ubuntu/): The AI requirements installer sets up Windows or Ubuntu for local AI apps in one run: Python 3.10-3.14, CUDA 12.9 and 13.2, cuDNN 9.20, C++ tools and FFmpeg.
+- [PC Setup, CUDA and Troubleshooting](https://furkangozukara.com/topics/pc-setup/): Make your PC AI-ready: the Windows and Ubuntu requirements installers, fixes for CUDA and C++ build errors, pre-compiled libraries, Hugging Face errors and installation tips.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Pre-Compiled Flash Attention & xFormers Wheels + CUDA Archs Guide](https://www.patreon.com/posts/159064759)**: Pre-compiled AI library wheels for Windows and Linux, such as Flash Attention 2.8.4 for Torch 2.11 and CUDA 13, built with the right CUDA archs for each GPU. ([guide](https://furkangozukara.com/apps/pre-compiled-flash-attention-xformers-wheels-cuda-archs-guide/))
+- **[AI Requirements Installers: 1-Click Windows & Ubuntu PC Setup](https://www.patreon.com/posts/172290854)**: AI Requirements Installers make a Windows or Ubuntu PC ready for local AI apps: NVIDIA driver, Python 3.10 to 3.14, CUDA 13.2, cuDNN 9.20 and C++ tools. ([guide](https://furkangozukara.com/apps/ai-requirements-installers-1-click-windows-ubuntu-pc-setup/))
+- **[CUDA and C++ Tools Compiling Errors: Windows Fix Guide for AI Apps](https://www.patreon.com/posts/111553210)**: CUDA and C++ build errors in Python AI apps are solved once and for all: set up Visual Studio, CUDA 13.1 and 12.9.1, cuDNN, FFmpeg and TensorRT on Windows. ([guide](https://furkangozukara.com/apps/cuda-and-c-tools-compiling-errors-windows-fix-guide-for-ai-apps/))
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 ![ALT](./media/images/gemm-hierarchy-with-epilogue-no-labels.png "Complete CUDA GEMM decomposition")
 # Overview
 
